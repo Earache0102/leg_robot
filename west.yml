@@ -1,0 +1,10 @@
+# SPDX-License-Identifier: Apache-2.0
+manifest:
+  remotes:
+    - name: mambo
+      url-base: https://github.com/ttwards
+  projects:
+    - name: mambo
+      remote: mambo
+      revision: master
+      import: true
